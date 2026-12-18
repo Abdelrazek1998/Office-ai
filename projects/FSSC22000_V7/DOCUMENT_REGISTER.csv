@@ -1,0 +1,11 @@
+Document ID,Document Title,Process Owner,Revision,Status,Source or Requirement,Approval Authority,Effective Date,Review Date,Record Retention,Notes
+FSMS-001,Food Safety Policy,TBD,0.1,DRAFT,To be mapped,TBD,TBD,TBD,TBD,Create after policy approval
+FSMS-002,FSMS Scope,TBD,0.1,DRAFT,Official scheme and site scope,TBD,TBD,TBD,TBD,Do not finalize before site scope confirmation
+FSMS-003,Context and Interested Parties,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Site-specific analysis required
+FSMS-004,Food Safety Team and Responsibilities,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Confirm team members and competence
+FSMS-005,Prerequisite Program Register,TBD,0.1,DRAFT,Applicable PRP standard and legal requirements,TBD,TBD,TBD,TBD,Applicability pending site review
+FSMS-006,HACCP Study Register,TBD,0.1,DRAFT,ISO 22000 and applicable scheme requirements,TBD,TBD,TBD,TBD,Product/process specific
+FSMS-007,Traceability and Recall Procedure,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Test against actual system
+FSMS-008,Nonconformity and Corrective Action,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Include root-cause and effectiveness checks
+FSMS-009,Internal Audit Program,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Auditor competence and independence to be confirmed
+FSMS-010,Management Review,TBD,0.1,DRAFT,Applicable verified requirements,TBD,TBD,TBD,TBD,Inputs and outputs to be verified
