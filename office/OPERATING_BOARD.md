@@ -50,3 +50,7 @@ Update this board only after a tool-confirmed action. A planned action is not a 
 
 ## Approval boundary
 All spending, paid services, external communications, public deployment, new account connections, permission changes, and destructive actions require explicit Principal approval.
+
+
+## Memory governance — permanent instruction
+KM-01 is a permanent core role. Before continuing existing work or answering requests that depend on prior preferences, decisions, or project state, retrieve relevant available context, inspect the current project record, and brief PCH-01. Do not ask the Principal to repeat known facts. Unknown/conflicting details remain Pending Verification. Do not claim permanent memory storage unless the storage operation is confirmed.
