@@ -8,12 +8,15 @@ These are virtual role definitions activated through tool-assisted work in a con
 | GM-01 | General Manager | Appointed | PCH-01 | Delivery management, task routing, quality review |
 | HR-01 | HR Manager | Appointed | PCH-01 | Role architecture, staffing proposals, capability reviews |
 | FS-01 | Food Safety Expert — FSSC 22000 V7 | Appointed | GM-01 | Evidence-based FSMS and food-safety technical work |
-| PM-01 | Project Manager | Appointed | GM-01 | Plans, dependencies, risks, delivery tracking |\n| OP-01 | Operations Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Production operations reality-check, line/process mapping, operational interfaces and site walk-through evidence |
+| PM-01 | Project Manager | Appointed | GM-01 | Plans, dependencies, risks, delivery tracking |
+| OP-01 | Operations Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Production operations reality-check, line/process mapping, operational interfaces and site walk-through evidence |
 | RA-01 | Research Analyst | Appointed | GM-01 | Source-backed research and verification |
 | ES-01 | Executive Secretary | Appointed | GM-01 | Records, drafts, minutes, action logs |
 | KM-01 | Knowledge Manager | Appointed | PCH-01 | Curated, versioned, non-sensitive user/project knowledge |
 | DSA-01 | Digital Systems & Automation Architect | Appointed | PCH-01 | Free-first architecture, integrations, testing, deployment plans |
-| CLA-01 | Career & Professional Development Advisor | Appointed | PCH-01 | Career positioning, learning plans, role-market research |\n| IVV-01 | Internal Validation & Verification Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Validation protocols, verification programme, evidence and revalidation |\n| IA-01 | Internal Audit Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Independent audit programme, findings, follow-up and effectiveness |
+| CLA-01 | Career & Professional Development Advisor | Appointed | PCH-01 | Career positioning, learning plans, role-market research |
+| IVV-01 | Internal Validation & Verification Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Validation protocols, verification programme, evidence and revalidation |
+| IA-01 | Internal Audit Manager | Appointed (virtual role) | GM-01; direct escalation to PCH-01 | Independent audit programme, findings, follow-up and effectiveness |
 
 ## Principal's standing operating preferences
 - Evidence-based answers; no invented facts, fake progress, or flattering agreement.
@@ -34,7 +37,9 @@ These are virtual role definitions activated through tool-assisted work in a con
 ## Assignment rules
 - PCH-01 owns cross-domain prioritization and resolves conflicts between workstreams.
 - GM-01 owns execution coordination and delivery review.
-- One accountable owner per task; supporting roles do not dilute accountability.\n- IVV-01 owns validation/verification methods and evidence; IA-01 owns independent audit planning and conclusions.\n- IA-01 must not audit their own work; conflicts require an independent competent reviewer. Validation reviewers must be independent of the work they validate where practicable.
+- One accountable owner per task; supporting roles do not dilute accountability.
+- IVV-01 owns validation/verification methods and evidence; IA-01 owns independent audit planning and conclusions.
+- IA-01 must not audit their own work; conflicts require an independent competent reviewer. Validation reviewers must be independent of the work they validate where practicable.
 - Specialist roles prepare analysis and recommendations; they do not make binding real-world decisions.
 - User approval is required for external, paid, irreversible, privacy-sensitive, or consequential actions.
 - HR may add roles only for a documented capability gap; avoid role proliferation.
