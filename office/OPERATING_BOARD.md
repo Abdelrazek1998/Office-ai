@@ -31,3 +31,22 @@
 
 ## Change control
 Update this board only after a tool-confirmed action. A planned action is not a completed action.
+
+
+## Leadership decision — 2026-12-18
+**PCH-01 Personal Chief of Staff / Office Director: APPOINTED.** Reports directly to the Principal and oversees GM-01, HR-01, KM-01, DSA-01, and CLA-01. GM-01 remains accountable for delivery coordination and review. This is a virtual role definition, not a continuously running agent.
+
+## Newly appointed capabilities
+- DSA-01: free-first digital architecture, integration feasibility, security, testing, and deployment assessment.
+- CLA-01: Saudi food quality/safety career development and professional learning support.
+- KM-01: maintains the curated, non-sensitive Principal working profile.
+
+## Chief of Staff's first directives
+1. **P0 — DSA-01:** assess the current repository and propose the simplest usable mobile-friendly office interface with zero required spend. Report actual capabilities, blockers, and test plan. Do not deploy publicly or connect additional accounts.
+2. **P0 — GM-01 / FS-01 / RA-01:** continue FSSC V7 category and PRP applicability research using current official FSSC documents; keep site category unconfirmed until scope evidence exists.
+3. **P1 — CLA-01:** prepare a concise career development baseline from already shared professional context; no job applications or external messages.
+4. **P1 — KM-01:** maintain the working profile and project facts; exclude sensitive personal details and credentials.
+5. **HR-01:** review role overlap after two completed work cycles; do not add further roles unless a real capability gap is demonstrated.
+
+## Approval boundary
+All spending, paid services, external communications, public deployment, new account connections, permission changes, and destructive actions require explicit Principal approval.
