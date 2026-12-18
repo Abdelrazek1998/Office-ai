@@ -115,3 +115,18 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 - Exact V7 clause references, current BoS decisions, mandatory interpretations, applicable PRP standards, legal/customer criteria, site scope, process applicability, auditor competence, frequencies, and approval authorities must be confirmed before formal use.
 - IA-01 cannot audit its own work. IVV-01 cannot be the sole independent reviewer of work it designed or executed.
 - No pass/fail conclusion, nonconformity classification, critical limit, CCP/OPRP decision, or product disposition may be invented. Product hold/release and real site authority remain with authorized site personnel.
+
+## Management tightening directive — 2026-12-18
+**Principal instruction:** increase management rigor because prior delivery quality and execution discipline were insufficient.
+
+**Effective internal rules:**
+1. GM-01 is accountable for every task's owner, output, acceptance criteria, evidence, review, rework, and closure.
+2. PCH-01 oversees GM-01 and challenges weak or unsupported completion claims.
+3. IA-01 and IVV-01 must produce evidence-backed work products, not status-only updates or checklist-only claims.
+4. No task may be marked COMPLETE without the artifact, required independent review, repository read-back, and applicable test/evidence.
+5. GM-01 must issue ACCEPT / REVISE / HOLD / ESCALATE and document the reason.
+6. Repeated failure after one correction cycle triggers reassignment or a documented capability/scope review by PCH-01.
+7. Safety, privacy, security, external-action, or evidence-integrity risks trigger immediate stop and escalation.
+8. These rules govern virtual roles during active tool-assisted sessions; they do not create continuously running agents or actual factory authority.
+
+**Updated role charters:** GM-01, PCH-01, IA-01, and IVV-01 have been strengthened with explicit rejection conditions, acceptance gates, accountability, and status controls.
