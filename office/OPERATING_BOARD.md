@@ -140,3 +140,14 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 - IVV-01: review validation/verification evidence and independence; no invented acceptance limits.
 - GM-01: reject unsupported PASS/COMPLETE claims; escalate overdue or weak deliverables.
 **Site authority boundary:** only authorized competent factory personnel may approve suppliers, place/release product holds, decide disposition, or initiate market actions.
+
+## Operations management function — 2026-12-18
+**OP-01 Operations Manager: APPOINTED (virtual role).** Reports to GM-01 with direct escalation to PCH-01. Owns operational reality-check of production line assumptions, process sequence, line/equipment register, material/personnel/product/waste flows, shared-equipment interfaces, changeovers, cleaning access, start-up/shutdown and abnormality controls. OP-01 does not exercise factory authority or access employer systems.
+
+**OPS-001 — Operational review of provisional production-line model: DESK REVIEW COMPLETE; SITE VERIFICATION ON HOLD.**
+- Candidate gum/biscuit/wafer/chocolate/cake/snack families remain unconfirmed at the Jeddah site.
+- The upstairs Fruity Pop example remains user-reported and requires confirmation of current configuration.
+- No floor plan, complete line register, shift/capacity data, or as-built drawing is available in the reviewed project files.
+- OP-01 issued a blank site walk-through checklist and evidence request matrix.
+- GM-01 must not accept the provisional layout as a verified site layout.
+- Role definition and OPS-001 review have been stored and read back.
