@@ -81,3 +81,26 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 **Separation rule:** IA-01 must not audit their own work. IVV-01 must not be the sole independent reviewer of controls they designed or implemented. FS-01 provides technical support but cannot control audit conclusions. These are virtual role definitions, not factory appointments or proof of implementation.
 
 **New framework:** `projects/FSSC22000_V7/INTERNAL_ASSURANCE_FRAMEWORK.md` created. Site programme, personnel, frequencies, competence, and records remain Pending Verification / management approval.
+
+
+## FSSC V7 system build — execution started 2026-12-18
+**Project:** FSMS-V7-001. The office has created and verified the first controlled system-building assets:
+- Master FSMS requirement-family register.
+- PRP master programme assessment register.
+- FSSC V7 additional-requirements topic register.
+- HACCP study development and approval method.
+- Existing internal validation/verification and internal audit framework.
+
+**Task ownership:**
+- FS-01: technical owner; requirements mapping, PRP/HACCP/FSSC additional requirements.
+- RA-01: verify current official Scheme, BoS decisions, interpretation articles, legal and scientific sources.
+- PM-01: milestones, missing inputs, evidence index, dependencies and action log.
+- KM-01: document IDs, revisions, source records and continuity.
+- IVV-01: validation/verification programme and evidence quality.
+- IA-01: independent audit programme and impartial findings.
+- GM-01: integration review and quality gate.
+- PCH-01: priority and escalation.
+
+**Hold points:** No site scope/category conclusion, HACCP hazard ranking, CCP/OPRP decision, critical limit, legal compliance conclusion, validation pass, internal audit pass, or certification readiness statement without site-specific objective evidence and competent authorized approval.
+
+**Next execution gate:** Collect and verify authorized site profile, product/process families, actual flow diagrams, applicable legal/customer requirements, existing procedures/records, and current controlled normative documents. Use sanitized excerpts only; no confidential employer records should be uploaded without authorization.
