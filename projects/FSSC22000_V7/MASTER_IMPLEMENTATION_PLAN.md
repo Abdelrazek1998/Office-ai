@@ -70,7 +70,21 @@ Assess each applicable Part 2 Section 2.5 requirement, including (as relevant to
 **Outputs:** evidence-based gap closure; audit plan; interview readiness; site walk-through; document/evidence index; open NCR closure.
 **Gate:** management authorizes readiness only after objective evidence supports implementation. Certification outcome remains the certification body's decision.
 
-## 5. Priority sequence
+## 5. Workstream assignments and deliverables
+| Workstream | Accountable virtual role | Supporting roles | First controlled output | Current status |
+|---|---|---|---|---|
+| Project control and evidence intake | PM-01 | KM-01, ES-01 | Site data request, action log, evidence index | OPEN — site inputs pending |
+| Scheme and legal source control | RA-01 | FS-01, KM-01 | V7 source register and change log | BASELINE RECORDED — recheck before use |
+| FSMS requirement mapping | FS-01 | RA-01, GM-01 | Master requirements register | TEMPLATE CREATED — site assessment not started |
+| PRP programme assessment | FS-01 | IVV-01, PM-01 | PRP master programme register | TEMPLATE CREATED — applicability pending |
+| HACCP and hazard control | FS-01 | IVV-01, RA-01 | HACCP study method | METHOD CREATED — no site study approved |
+| FSSC additional requirements | FS-01 | RA-01, IVV-01 | Additional requirements register | TEMPLATE CREATED — item-by-item assessment pending |
+| Validation and verification | IVV-01 | FS-01, PM-01 | Internal assurance framework and validation register | FRAMEWORK CREATED — site programme pending |
+| Internal audit | IA-01 | RA-01, PM-01 | Risk-based audit programme and audit records | FRAMEWORK CREATED — site programme pending |
+| Document control | KM-01 | ES-01, GM-01 | Document register and revision control | REGISTER EXPANSION IN PROGRESS |
+| Management review and readiness | GM-01 | FS-01, IA-01, IVV-01 | Readiness report and management review pack | NOT STARTED |
+
+## 6. Priority sequence
 P0: confirm scope/category and applicable normative PRPs.  
 P0: establish controlled site profile and document/evidence register.  
 P0: verify actual process flows and product groups.  
@@ -79,22 +93,32 @@ P1: map and implement applicable FSSC additional requirements.
 P2: build competence, performance, internal audit, and management review evidence.  
 P2: conduct readiness review and close gaps.
 
-## 6. Evidence rules
+## 7. Evidence rules
 Every requirement entry should record: source/version/section; applicability rationale; site control; accountable owner; controlled document; objective record; verification method; status; gap/action; reviewer; review date.
 
 Acceptable evidence must be current, attributable, legible, retrievable, and representative. A written procedure alone does not prove implementation.
 
-## 7. Mandatory hold points
+## 8. Mandatory hold points
 - No final category or scope until site activity and end products are verified.
 - No hazard analysis approval until actual process flows, product characteristics, intended use, and relevant hazards are confirmed.
 - No CCP/OPRP designation based only on templates or generic industry assumptions.
 - No claim of FSSC conformity or audit readiness without completed, sampled objective evidence.
 - No real product-release or safety-critical decision by the virtual office.
 
-## 8. Official sources to maintain
+## 9. Official sources to maintain
 - FSSC Scheme Documents: https://www.fssc.com/fssc-22000/scheme-documents/
 - FSSC Version 7 FAQ: https://www.fssc.com/fssc-22000/version-7-faq/
 - FSSC Version 7 Additional Requirements: https://www.fssc.com/fssc-22000/fssc-22000-v7-additional-requirements/
 - FSSC Become Certified: https://www.fssc.com/fssc-22000/become-fssc-22000-certified/
 
 **Review frequency:** at each official scheme/BoS update and before any formal gap assessment or certification audit.
+
+
+## 10. Execution log — 2026-12-18
+Created and read-back verified:
+- `FSMS_REQUIREMENTS_MASTER_REGISTER.csv` — high-level requirement-family register; clause-level mapping remains subject to controlled standard review.
+- `PRP_MASTER_PROGRAMME.csv` — PRP assessment workstreams; not a complete substitute for ISO 22002-100:2025 or the applicable sector standard.
+- `FSSC_ADDITIONAL_REQUIREMENTS_REGISTER.csv` — topic-level applicability prompts; exact wording and clause references must be confirmed against the controlled V7 Scheme Part 2, current BoS decisions, and mandatory interpretation articles.
+- `HACCP_STUDY_METHOD.md` — controlled method only; no site-specific hazard analysis has been performed or approved.
+
+**Current project state:** System architecture and templates are being built. Site scope, category, product/process data, legal register, actual controls, personnel, and implementation records remain Pending Verification. No conformity or certification-readiness claim is made.
