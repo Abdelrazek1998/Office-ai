@@ -71,3 +71,13 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 1. Validate dashboard links and local task behavior in a real mobile browser.
 2. Define a secure, free-first synchronization/runtime architecture; do not embed secrets in static JavaScript.
 3. Keep publishing blocked pending explicit approval.
+
+
+## Internal assurance departments — 2026-12-18
+**IVV-01 — Internal Validation & Verification Manager: APPOINTED (virtual role).** Responsible for validation protocols, verification programme design, evidence traceability, revalidation triggers, and effectiveness evidence. Reports to GM-01 with direct escalation to PCH-01.
+
+**IA-01 — Internal Audit Manager: APPOINTED (virtual role).** Responsible for risk-based internal audit programme, auditor impartiality, objective findings, follow-up, and effectiveness review. Reports to GM-01 with direct escalation to PCH-01.
+
+**Separation rule:** IA-01 must not audit their own work. IVV-01 must not be the sole independent reviewer of controls they designed or implemented. FS-01 provides technical support but cannot control audit conclusions. These are virtual role definitions, not factory appointments or proof of implementation.
+
+**New framework:** `projects/FSSC22000_V7/INTERNAL_ASSURANCE_FRAMEWORK.md` created. Site programme, personnel, frequencies, competence, and records remain Pending Verification / management approval.
