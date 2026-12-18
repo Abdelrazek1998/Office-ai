@@ -34,6 +34,13 @@ Every assignment should have an owner, a clear deliverable, evidence/source requ
 - Do not claim continuous background execution, scheduled monitoring, or persistent access unless it has been implemented and tested.
 - Keep secrets, passwords, tokens, and personal identifiers out of the repository.
 
+## Engineering and design references
+
+- [Coding agent instructions](AGENTS.md)
+- [Upstream skills and design integration register](INTEGRATION/UPSTREAM_SKILLS_REGISTER.md)
+- [Dashboard design system](docs/DESIGN_SYSTEM.md)
+- Local project skills: `.agents/skills/office-code-quality/SKILL.md` and `.agents/skills/office-ui-review/SKILL.md` (for compatible coding-agent runtimes; not activated in ChatGPT by themselves).
+
 ## Initial release
 
 See [the team roster](employees/ROSTER.md), [task workflow](workflows/TASK_WORKFLOW.md), and [knowledge policy](knowledge/KNOWLEDGE_POLICY.md).
