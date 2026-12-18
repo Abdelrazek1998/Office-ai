@@ -1,6 +1,6 @@
 # AI Office — Coding Agent Instructions
 
-This repository is a public, free-first virtual office project. Read this file before changing code.
+This repository is a public, zero-cost virtual office project. Read this file and `office/ZERO_COST_POLICY.md` before changing code. Zero spending is mandatory: do not introduce paid plans, paid APIs, card-required trials, metered billing, or possible overages.
 
 ## Source of truth
 - `OFFICE_CHARTER.md`: authority, approval and privacy boundaries.
