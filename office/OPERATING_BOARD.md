@@ -151,3 +151,24 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 - OP-01 issued a blank site walk-through checklist and evidence request matrix.
 - GM-01 must not accept the provisional layout as a verified site layout.
 - Role definition and OPS-001 review have been stored and read back.
+
+
+## Upstream skills and design integration — 2026-12-18
+**AO-UI-002 — INTEGRATION BASELINE CREATED; STATIC CHECKS PASSED; BROWSER VALIDATION PENDING.**
+
+Verified repository artifacts:
+- `INTEGRATION/UPSTREAM_SKILLS_REGISTER.md`: high-star coding/design references, source provenance, compatibility and licensing gates.
+- `AGENTS.md`: repository-wide coding-agent instructions.
+- `.agents/skills/office-code-quality/SKILL.md`: original local engineering workflow skill.
+- `.agents/skills/office-ui-review/SKILL.md`: original local UI review skill.
+- `docs/DESIGN_SYSTEM.md`: Arabic-first visual system and role identity tokens.
+- Dashboard now displays all 13 roster roles exactly once and includes all 13 roles in task-owner choices.
+- README and dashboard navigation link to the integration and design documents.
+
+**Upstream selection:** mattpocock/skills, obra/superpowers, affaan-m/ECC, UI UX Pro Max, Impeccable, Awesome DESIGN.md and shadcn/ui were researched as relevant high-star references. Their README content was inspected where available. Star counts are approximate dated catalog snapshots, not quality guarantees.
+
+**Important boundary:** No upstream skill package was installed into ChatGPT or a coding-agent runtime, and no upstream source code was copied. The two local `SKILL.md` files are project-specific adaptations for compatible coding agents; they do not activate themselves in this ChatGPT session. The static dashboard remains non-agentic and browser-local.
+
+**Verification evidence:** all 13 role links resolve to existing employee files; all 13 owner options are present; no duplicate assurance cards or literal escaped newline artifacts remain; all new documents and changed files were read back from GitHub. A real mobile/desktop browser test has not yet been performed.
+
+**Release boundary:** GitHub Pages remains unpublished. No new services, paid APIs, secrets, account permissions or public deployment were enabled.
