@@ -130,3 +130,13 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 8. These rules govern virtual roles during active tool-assisted sessions; they do not create continuously running agents or actual factory authority.
 
 **Updated role charters:** GM-01, PCH-01, IA-01, and IVV-01 have been strengthened with explicit rejection conditions, acceptance gates, accountability, and status controls.
+
+## FSSC V7 operational procedure pack — 2026-12-18
+**Created and read-back verification pending:** FSMS-018 Supplier Approval and Monitoring Procedure; FSMS-019 Traceability, Withdrawal and Recall Procedure; FSMS-020 Control of Nonconforming and Potentially Unsafe Product. All are draft templates, not approved site procedures or evidence of implementation.
+- FS-01: technical review of hazard/risk logic and exact applicability against controlled current sources.
+- PM-01: obtain authorized, redacted site inputs and maintain dependencies/open actions.
+- KM-01: register document IDs, revision/status, and evidence links.
+- IA-01: later audit implementation and records; do not audit own design work.
+- IVV-01: review validation/verification evidence and independence; no invented acceptance limits.
+- GM-01: reject unsupported PASS/COMPLETE claims; escalate overdue or weak deliverables.
+**Site authority boundary:** only authorized competent factory personnel may approve suppliers, place/release product holds, decide disposition, or initiate market actions.
