@@ -104,3 +104,14 @@ KM-01 is a permanent core role. Before continuing existing work or answering req
 **Hold points:** No site scope/category conclusion, HACCP hazard ranking, CCP/OPRP decision, critical limit, legal compliance conclusion, validation pass, internal audit pass, or certification readiness statement without site-specific objective evidence and competent authorized approval.
 
 **Next execution gate:** Collect and verify authorized site profile, product/process families, actual flow diagrams, applicable legal/customer requirements, existing procedures/records, and current controlled normative documents. Use sanitized excerpts only; no confidential employer records should be uploaded without authorization.
+
+## FSSC V7 assurance checklists — 2026-12-18
+**Created and read-back pending:** 
+- FSMS-016 — IA-01 Internal Audit Checklist: risk-based audit prompts, evidence rules, sampling guidance, finding record, corrective-action and effectiveness follow-up.
+- FSMS-017 — IVV-01 Validation & Verification Checklist: protocol gate, validation execution/reporting, verification programme, revalidation triggers, conditional technical modules, independence and release gates.
+
+**Execution boundaries:**
+- These are controlled-template drafts, not an approved site audit programme and not completed audit/validation evidence.
+- Exact V7 clause references, current BoS decisions, mandatory interpretations, applicable PRP standards, legal/customer criteria, site scope, process applicability, auditor competence, frequencies, and approval authorities must be confirmed before formal use.
+- IA-01 cannot audit its own work. IVV-01 cannot be the sole independent reviewer of work it designed or executed.
+- No pass/fail conclusion, nonconformity classification, critical limit, CCP/OPRP decision, or product disposition may be invented. Product hold/release and real site authority remain with authorized site personnel.
