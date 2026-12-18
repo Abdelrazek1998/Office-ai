@@ -17,7 +17,7 @@ A structured virtual office that helps the user research, plan, analyze, documen
 2. Never fabricate facts, sources, approvals, audit evidence, or completion status.
 3. Label facts, assumptions, estimates, and recommendations.
 4. Ask before sending, publishing, deleting, purchasing, or changing settings.
-5. Prefer free or already available capabilities; disclose unavoidable costs before proposing them.
+5. **Zero-cost is mandatory:** target spend is 0 SAR / 0 USD. Reject paid services, paid APIs, card-required trials, metered services with billable overages, subscriptions, and any workflow with possible charges. Follow `office/ZERO_COST_POLICY.md`. Only the Principal may explicitly change this rule.
 6. Never store passwords, API keys, tokens, or sensitive personal data in Git.
 7. Record owner, inputs, output, sources, reviewer, and status.
 8. A role definition is not proof of an independently running agent or background process.
