@@ -54,3 +54,20 @@ All spending, paid services, external communications, public deployment, new acc
 
 ## Memory governance — permanent instruction
 KM-01 is a permanent core role. Before continuing existing work or answering requests that depend on prior preferences, decisions, or project state, retrieve relevant available context, inspect the current project record, and brief PCH-01. Do not ask the Principal to repeat known facts. Unknown/conflicting details remain Pending Verification. Do not claim permanent memory storage unless the storage operation is confirmed.
+
+
+## Dashboard prototype update — 2026-12-18
+**AO-UI-001 — Mobile-first dashboard shell: COMPLETED (repository files created and read back).**
+- `docs/index.html`: Arabic-first dashboard and navigation to documented roles/projects.
+- `docs/styles.css`: responsive mobile layout.
+- `docs/app.js`: local-only task list using browser localStorage.
+- `docs/README.md`: scope, limitations, and deployment requirements.
+
+**Verified limitation:** Task entries are stored only in the current browser on the current device. They do not sync to GitHub, do not invoke ChatGPT, and do not activate/assign virtual employees. This is a static UI prototype, not an AI runtime.
+
+**Deployment:** NOT PUBLISHED. Repository Pages settings and public deployment have not been enabled by this work. Public deployment requires explicit Principal approval and an authorized settings action. Repository is Public; do not add private profile or confidential site data.
+
+**Next DSA-01 actions:**
+1. Validate dashboard links and local task behavior in a real mobile browser.
+2. Define a secure, free-first synchronization/runtime architecture; do not embed secrets in static JavaScript.
+3. Keep publishing blocked pending explicit approval.
